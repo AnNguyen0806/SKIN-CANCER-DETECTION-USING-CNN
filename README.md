@@ -6,15 +6,6 @@ Malignant: Tổn thương da ác tính.
 Dữ liệu được chia sẵn thành hai tập:
 Training set
 Testing set
-Cấu trúc thư mục:
-Skin-Cancer/
-├── train/
-│   ├── benign/
-│   └── malignant/
-└── test/
-    ├── benign/
-    └── malignant/
-
 Trong quá trình huấn luyện, ảnh được:
 Resize về kích thước 224 × 224.
 Chuẩn hóa giá trị pixel về khoảng [0,1].
